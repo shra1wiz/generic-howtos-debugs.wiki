@@ -19,7 +19,7 @@ Steps to get a Spot Instance:
 Seeing the following error: "Failed to connect to your instance"
 <img width="810" alt="AWS_EC2_FailedInstanceConnect" src="https://github.com/user-attachments/assets/ee119abc-1c47-40c0-ae00-c5dc99e23250" />
 
-#### Solution:
+**Solution:**
 1. In your AWS EC2 Console, go to the instance Summary here "EC2 > Instances > i-<instance_id>"
 2. When in there, select "Security"
 3. Based on the "Security Group" used by your instance, click it to view the specific rules in there
