@@ -24,7 +24,7 @@ Seeing the following error: "Failed to connect to your instance"
 2. When in there, select "Security"
 3. Based on the "Security Group" used by your instance, click it to view the specific rules in there
 4. In there, click on "Inbound rules"
-5. Edit is and change to "IPv4, ssh, TCP, 22, 0.0.0.0/0". It might not accept it, if the current default rule is being edited.
+5. Edit it and change to "IPv4, ssh, TCP, 22, 0.0.0.0/0". It might not accept it, if the current default rule is being edited.
 6. If so, add a new rule like above. Once it is added, you can delete the previous default rule
 7. With this change, you should be able to ssh to your EC2 instance.
 
