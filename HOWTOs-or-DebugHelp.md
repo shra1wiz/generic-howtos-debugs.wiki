@@ -2,6 +2,7 @@ Welcome to the generic-howtos-debugs wiki!
 
 
 ***
+#### Spot Instance on AWS
 Use Spot Instances on AWS than On-Demand Instances, for saving on AWS costs. \
 https://aws.amazon.com/ec2/spot/
 
